@@ -4,7 +4,7 @@ IslandCore is a standalone source repository for the UnlockerIsland plugin.
 
 ## Included
 
-- `FufuLauncher.UnlockerIsland/` — the C++ DLL project and its bundled MinHook x64 library
+- `UnlockerIsland/` — the C++ DLL project and its bundled MinHook x64 library
 - `IslandCore.sln` — a solution containing only the plugin project
 - `LICENSE` — the license supplied with the source
 

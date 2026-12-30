@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files"><UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier><Extensions>cpp;c;cc;cxx;c++;cppm;ixx;asm;asmx</Extensions></Filter>
+    <Filter Include="Header Files"><UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier><Extensions>h;hh;hpp;hxx;h++;inl;inc;ipp</Extensions></Filter>
+    <Filter Include="Resource Files"><UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier><Extensions>rc;ico;cur;bmp;dlg;rc2;png;gif</Extensions></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Debug|Win32"><Filter>Resource Files</Filter></ResourceCompile>
+    <ResourceCompile Include="Release|Win32"><Filter>Resource Files</Filter></ResourceCompile>
+    <ResourceCompile Include="Debug|x64"><Filter>Resource Files</Filter></ResourceCompile>
+    <ResourceCompile Include="Release|x64"><Filter>Resource Files</Filter></ResourceCompile>
+    <ClInclude Include="Config\Config.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="AntiCensor\AntiCensor.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="DomainMap\DomainMap.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Core\Hooks.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Core\PageShortcuts.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Core\Compatibility.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="ResinChoices\ResinChoices.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Core\SharedState.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Patterns\Patterns.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Patterns\Game73.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Automation\Automation.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="RainbowDamage\RainbowDamage.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="HideUI\HideUI.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="UnderwaterMask\UnderwaterMask.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Visual\Visual.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="FreeCamera\FreeCamera.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Camera\Camera.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="CameraOffset\CameraOffset.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="CameraTweaks\CameraTweaks.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="CameraDistance\CameraDistance.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="CameraCollision\CameraCollision.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="PaimonFollow\PaimonFollow.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="VolumetricCloud\VolumetricCloud.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="TransparentJitter\TransparentJitter.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="il2cpp\Il2CppArray.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="il2cpp\Il2CppList.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="il2cpp\Il2CppObject.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="MinHook\MinHook.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Scanner\Scanner.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Core\Utils.h"><Filter>Header Files</Filter></ClInclude>
+    <ClCompile Include="Config\Config.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="AntiCensor\AntiCensor.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="DomainMap\DomainMap.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Core\dllmain.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Core\Hooks.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="ResinChoices\ResinChoices.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Scanner\Scanner.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Core\SharedState.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Patterns\Patterns.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Automation\Automation.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="RainbowDamage\RainbowDamage.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="HideUI\HideUI.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="UnderwaterMask\UnderwaterMask.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Visual\Visual.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="FreeCamera\FreeCamera.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Camera\Camera.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="CameraOffset\CameraOffset.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="CameraTweaks\CameraTweaks.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="CameraDistance\CameraDistance.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="CameraCollision\CameraCollision.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="PaimonFollow\PaimonFollow.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="VolumetricCloud\VolumetricCloud.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="TransparentJitter\TransparentJitter.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ResourceCompile Include="MinHook\libMinHook.x64.lib"><Filter>Resource Files</Filter></ResourceCompile>
+    <MASM Include="AntiCensor\AssetRegion.asm"><Filter>Source Files</Filter></MASM>
+    <ResourceCompile Include="Resource.rc"><Filter>Resource Files</Filter></ResourceCompile>
+  </ItemGroup>
+</Project>
